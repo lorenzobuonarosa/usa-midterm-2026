@@ -1,0 +1,597 @@
+{
+ "generated_at": "2026-12-08T05:02:30Z",
+ "checks": [
+  {
+   "name": "dati_in_calo_o_mancanti",
+   "status": "warn",
+   "detail": "294 gare: tenuto il dato precedente",
+   "gare": [
+    {
+     "race_id": "87214",
+     "name": "Michigan US Senate",
+     "problemi": [
+      "voti in calo (4782586 -> 4781063)",
+      "candidati scomparsi: Daniel Varney Tamba Pawa"
+     ]
+    },
+    {
+     "race_id": "87302",
+     "name": "New Jersey US Senate",
+     "problemi": [
+      "candidati scomparsi: Adam Sheridan, Eduardo Castille, Gary Stout, Geoff Rickly, Heier, Someone From Out of State, William Hunt"
+     ]
+    },
+    {
+     "race_id": "87438",
+     "name": "Texas US Senate",
+     "problemi": [
+      "voti in calo (10014882 -> 9916039)"
+     ]
+    },
+    {
+     "race_id": "87283",
+     "name": "New Hampshire US Senate",
+     "problemi": [
+      "candidati scomparsi: No Name"
+     ]
+    },
+    {
+     "race_id": "87215",
+     "name": "Michigan Governor",
+     "problemi": [
+      "candidati scomparsi: Henry Joseph Lester"
+     ]
+    },
+    {
+     "race_id": "87476",
+     "name": "Tennessee Governor",
+     "problemi": [
+      "candidati scomparsi: Dave Seeman, Victor L. Scoggin"
+     ]
+    },
+    {
+     "race_id": "87130",
+     "name": "Illinois Governor",
+     "problemi": [
+      "candidati scomparsi: Joseph L. Mosley"
+     ]
+    },
+    {
+     "race_id": "87329",
+     "name": "New York Governor",
+     "problemi": [
+      "voti in calo (17449009 -> 6077473)"
+     ]
+    },
+    {
+     "race_id": "87503",
+     "name": "Vermont Governor",
+     "problemi": [
+      "voti in calo (309056 -> 309055)"
+     ]
+    },
+    {
+     "race_id": "87276",
+     "name": "Massachusetts Governor",
+     "problemi": [
+      "candidati scomparsi: James"
+     ]
+    },
+    {
+     "race_id": "86915",
+     "name": "Alaska at-large",
+     "problemi": [
+      "candidati scomparsi: James C. “Jim” McDermott"
+     ]
+    },
+    {
+     "race_id": "86945",
+     "name": "Arkansas 1",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86946",
+     "name": "Arkansas 2",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86947",
+     "name": "Arkansas 3",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86948",
+     "name": "Arkansas 4",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86921",
+     "name": "Arizona 5",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86925",
+     "name": "Arizona 9",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86968",
+     "name": "California 1",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86979",
+     "name": "California 2",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86990",
+     "name": "California 3",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "87001",
+     "name": "California 4",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "87005",
+     "name": "California 5",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "87006",
+     "name": "California 6",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "87007",
+     "name": "California 7",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "87008",
+     "name": "California 8",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "87009",
+     "name": "California 9",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86958",
+     "name": "California 10",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86959",
+     "name": "California 11",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86960",
+     "name": "California 12",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86961",
+     "name": "California 13",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86962",
+     "name": "California 14",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86963",
+     "name": "California 15",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86964",
+     "name": "California 16",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86965",
+     "name": "California 17",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86966",
+     "name": "California 18",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86967",
+     "name": "California 19",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86969",
+     "name": "California 20",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86970",
+     "name": "California 21",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86971",
+     "name": "California 22",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86972",
+     "name": "California 23",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86973",
+     "name": "California 24",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86974",
+     "name": "California 25",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86975",
+     "name": "California 26",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86976",
+     "name": "California 27",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86977",
+     "name": "California 28",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86978",
+     "name": "California 29",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86980",
+     "name": "California 30",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86981",
+     "name": "California 31",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86982",
+     "name": "California 32",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86983",
+     "name": "California 33",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86984",
+     "name": "California 34",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86985",
+     "name": "California 35",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86986",
+     "name": "California 36",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86987",
+     "name": "California 37",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86988",
+     "name": "California 38",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86989",
+     "name": "California 39",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86991",
+     "name": "California 40",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86992",
+     "name": "California 41",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86993",
+     "name": "California 42",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    },
+    {
+     "race_id": "86994",
+     "name": "California 43",
+     "problemi": [
+      "scrutinio in calo (100.0 -> 99.9)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "somma_contee_vs_totale",
+   "status": "warn",
+   "detail": "108 su 113 gare chiave: somma delle contee = totale statale",
+   "gare": [
+    {
+     "race_id": "86916",
+     "name": "Alaska US Senate",
+     "counties": 72,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 28,
+     "map_ok": false
+    },
+    {
+     "race_id": "87187",
+     "name": "Maine 2",
+     "counties": 391,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 11,
+     "map_ok": false
+    },
+    {
+     "race_id": "87188",
+     "name": "Maine US Senate",
+     "counties": 513,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 16,
+     "map_ok": false
+    },
+    {
+     "race_id": "87283",
+     "name": "New Hampshire US Senate",
+     "counties": 326,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 10,
+     "map_ok": false
+    },
+    {
+     "race_id": "87284",
+     "name": "New Hampshire Governor",
+     "counties": 326,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 10,
+     "map_ok": false
+    }
+   ]
+  },
+  {
+   "name": "contee_agganciate_al_topojson",
+   "status": "warn",
+   "detail": "5 gare senza mappa per contea (chiavi non agganciate): si mostra la tabella",
+   "gare": [
+    {
+     "race_id": "86916",
+     "name": "Alaska US Senate",
+     "counties": 72,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 28,
+     "map_ok": false
+    },
+    {
+     "race_id": "87187",
+     "name": "Maine 2",
+     "counties": 391,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 11,
+     "map_ok": false
+    },
+    {
+     "race_id": "87188",
+     "name": "Maine US Senate",
+     "counties": 513,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 16,
+     "map_ok": false
+    },
+    {
+     "race_id": "87283",
+     "name": "New Hampshire US Senate",
+     "counties": 326,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 10,
+     "map_ok": false
+    },
+    {
+     "race_id": "87284",
+     "name": "New Hampshire Governor",
+     "counties": 326,
+     "winner_flags_corrected": 0,
+     "sum_matches_state": false,
+     "fips_in_topojson": 10,
+     "map_ok": false
+    }
+   ]
+  },
+  {
+   "name": "gare_trovate_house",
+   "status": "ok",
+   "detail": "trovate 435, attese 435"
+  },
+  {
+   "name": "gare_trovate_senate",
+   "status": "ok",
+   "detail": "trovate 35, attese 35"
+  },
+  {
+   "name": "gare_trovate_governor",
+   "status": "ok",
+   "detail": "trovate 36, attese 36"
+  },
+  {
+   "name": "abbinamento_distretti",
+   "status": "ok",
+   "detail": "435 su 435 distretti abbinati",
+   "senza_geometria": [],
+   "senza_gara": []
+  }
+ ],
+ "aggregate_check": [
+  {
+   "chamber": "senate",
+   "civicapi_seats": {
+    "Democratic": 56,
+    "Republican": 44
+   },
+   "nostri_assegnati": {
+    "D": 49,
+    "R": 39,
+    "I": 2
+   }
+  },
+  {
+   "chamber": "governors",
+   "civicapi_seats": {
+    "Democratic": 30,
+    "Republican": 20
+   },
+   "nostri_assegnati": {
+    "D": 23,
+    "R": 17,
+    "I": 0
+   }
+  },
+  {
+   "chamber": "house",
+   "civicapi_seats": {
+    "Democratic": 260,
+    "Republican": 173
+   },
+   "nostri_assegnati": {
+    "D": 216,
+    "R": 129,
+    "I": 0
+   }
+  }
+ ]
+}
